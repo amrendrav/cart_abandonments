@@ -1,4 +1,4 @@
-package default.agent
+package com.retail.agent
 
 import com.embabel.agent.domain.io.UserInput
 import com.embabel.agent.testing.unit.FakeOperationContext

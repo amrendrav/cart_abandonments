@@ -1,5 +1,6 @@
-package com.retail.agent.cartrecovery
+package com.retail.service
 
+import com.retail.agent.cartrecovery.CustomerProfile
 import org.springframework.stereotype.Service
 
 @Service

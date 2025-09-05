@@ -2,6 +2,7 @@ package com.retail.agent.cartrecovery
 
 import com.embabel.agent.api.annotation.Action
 import com.embabel.agent.api.annotation.Agent
+import com.retail.service.CustomerService
 import org.springframework.stereotype.Component
 import java.time.Duration
 
